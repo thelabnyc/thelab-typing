@@ -928,7 +928,7 @@ dev = [
     { name = "mypy", specifier = "==2.5.0" },
     { name = "ruff", specifier = ">=0.17.8" },
     { name = "tox", specifier = ">=4.71.1" },
-    { name = "types-jsonschema", specifier = ">=4.26.0.20261006" },
+    { name = "types-jsonschema", specifier = ">=4.26.0.20261220" },
 ]
 docs = [
     { name = "django", specifier = ">=5.2,<5.3" },
