@@ -40,7 +40,7 @@ dev = [
     "djangorestframework-stubs (>=3.18.2)",
     "tox (>=4.71.1)",
     "jsonschema (>=4.26.0)",
-    "types-jsonschema (>=4.26.0.20261006)",
+    "types-jsonschema (>=4.26.0.20261220)",
 ]
 docs = [
     "pymdown-extensions (>=14.0.1,<15)",
