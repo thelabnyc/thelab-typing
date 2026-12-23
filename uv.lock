@@ -934,7 +934,7 @@ docs = [
     { name = "django", specifier = ">=5.2,<5.3" },
     { name = "djangorestframework", specifier = ">=3.18.3" },
     { name = "mkautodoc", specifier = ">=0.2.0,<0.3" },
-    { name = "pymdown-extensions", specifier = ">=14.0,<15" },
+    { name = "pymdown-extensions", specifier = ">=14.0.1,<15" },
     { name = "zensical", specifier = ">=0.1.7,<0.1.8" },
 ]
 
